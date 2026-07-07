@@ -1,0 +1,12 @@
+Paso,Descripcion,Filas,Nulos,Retencion (%)
+0 - Inicial,Dataset original cargado desde data/raw/,8160,753,100.0
+1 - Duplicados exactos,Eliminados 126 duplicados exactos,8034,753,98.46
+2 - user_id duplicados,Conservada fila con menos nulos por user_id,8000,743,98.04
+3 - subscription_plan,Mapeo de 15 variantes a 3 canonicos,8000,820,98.04
+4 - country,Mapeo de 26 variantes a 7 paises canonicos,8000,846,98.04
+5 - favorite_genre,Mapeo de 28 variantes a 7 generos canonicos,8000,897,98.04
+6 - age outliers,"Eliminados 120 registros fuera de [5,100]",7880,888,96.57
+7 - monthly_watch_time_mins,"Negativos eliminados, 99999->NaN, nulos imputados mediana por plan",7832,772,95.98
+8 - customer_support_tickets,"Eliminados -1, 99/150->NaN, imputados mediana",7805,770,95.65
+9 - last_login_date,Parseo multi-formato; invalidas y futuras -> NaT,7805,925,95.65
+10 - favorite_genre nulos,Imputados con moda por pais; fallback moda global,7805,640,95.65
